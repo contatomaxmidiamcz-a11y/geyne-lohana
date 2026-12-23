@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /pt/vip
+Disallow: /en/vip
+Disallow: /es/vip
+
+Sitemap: https://glimoveis.com.br/sitemap.xml
